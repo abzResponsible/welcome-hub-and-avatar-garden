@@ -1,14 +1,16 @@
-# Welcome to your Lovable project
+# Welcome Hub And Avatar Garden
+
+Build a polished lightweight multi-page app with Home, About, Dashborad page and about page where the dashboard is restricted to registered users only, while the rest of the app everybody can view. All registered users should have their own profile page with a unique avatar. Add a Profiles table to collect the data.
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/9d47da3e-cb1d-4dde-ba78-164b8e1b0b83).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +22,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
